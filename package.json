@@ -17,6 +17,7 @@
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "astro": "^7.4.14",
+    "jspdf": "^4.2.1",
     "lucide-react": "^1.88.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
