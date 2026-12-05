@@ -1,0 +1,32 @@
+---
+import FinoraApp from '../../components/FinoraApp';
+import '../../styles/global.css';
+
+export function getStaticPaths() {
+  return [
+    { params: { path: 'dashboard' } },
+    { params: { path: 'transactions' } },
+    { params: { path: 'budgets' } },
+    { params: { path: 'goals' } },
+    { params: { path: 'academy' } },
+    { params: { path: 'calculators' } },
+    { params: { path: 'bills' } },
+    { params: { path: 'reports' } },
+    { params: { path: 'health' } },
+    { params: { path: 'advanced' } },
+    { params: { path: 'settings' } },
+    { params: { path: 'auth' } },
+  ];
+}
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>FINORA · Your money, made clear</title>
+  </head>
+  <body>
+    <FinoraApp client:load />
+  </body>
+</html>
